@@ -1,0 +1,225 @@
+.bloq {
+    width: 100%;
+    height: 500px;
+    background-color: #4479a6;
+    position: relative;
+}
+.email {
+    position: relative;
+    width: 100%;
+    height: 95vh;
+    display: grid;
+    place-items: center;
+    margin-top: -400px;
+}
+
+.contactForm {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+    gap: 20px;
+    padding: 50px;
+    width: 90%;
+    height: 90%;
+    background: #9cdafa;
+    box-shadow: 1px 9px 20px -5px rgba(0, 0, 0, 0.59);
+    border-radius: 30px;
+}
+
+.form {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 85%;
+    margin-left: 30px;
+}
+
+.data1 h2{
+    color: #4479a6;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.data1 p {
+    color: #4479a6;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+form .inputBox {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.inputBox label {
+    color: #4479a6;
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.inputBox input[type="text"],
+.inputBox input[type="email"],
+.inputBox textarea {
+    border: none;
+    background: #cbebfb;
+    padding: 10px;
+    border-radius: 15px;
+    color: #1766a3;
+    resize: none;
+    font-family: poppins;
+    font-size: 15px;
+    
+}
+
+.inputBox input[type="text"]:focus,
+.inputBox input[type="email"]:focus,
+.inputBox textarea:focus {
+    outline: 2px solid #1766a3;
+}
+
+.form input[type="submit"]{
+    background: #4479a6;
+    display: inline-block;
+    text-align: center;
+    width: 250px;
+    padding: 10px;
+    border-radius: 15px;
+    color: #fff;
+    letter-spacing: 1px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 1px 9px 20px -5px rgba(0, 0, 0, 0.59);
+    transition: 0.3s;
+    font-family: poppins;
+}
+
+.form input[type="submit"]:hover{
+    background: #fff;
+    color: #4479a6;
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.imgBox {
+    position: relative;
+    width: 600px;
+    height: 600px;
+}
+
+.imgBox img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.textBox {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+}
+
+.infoContact {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.iconscontact {
+    font-size: 2rem;
+    margin-right: 10px;
+    color: #4479a6;
+}
+
+.infoContact p {
+    color: #4479a6;
+}
+
+.infoContact a {
+    color: #4479a6;
+}
+.rrss{
+    margin-top: -10px;
+}
+.rrss a {
+    padding: 40px;
+    font-size: 40px;
+    color: #4479a6;
+    transition: 0.3s;    
+}
+
+.rrss a:hover{
+    color: #fff;
+}
+
+@media(max-width: 768px) {
+    .email{
+        margin-bottom: 100px;
+    }
+    .contactForm {
+        max-width: 380px;
+        margin-top: -20px;
+        padding-top: 20px;
+        height: 800px;
+        margin-bottom: 1px;
+    }
+    .form {
+        margin-left: -40px;
+        max-width: 330px;
+    }
+    .info{
+        max-width: 330px;
+    }
+    .data1 {
+        max-width: 330px;
+    }
+    .data1 h2{
+        font-size: 1.3rem;
+        margin-bottom: 10px;
+        max-width: 350px;
+        text-align: center;
+        margin-left: -10px;
+    }
+    .data1 p {
+        width: 300px;
+        text-align: justify;
+        line-height: 1.5;
+        margin-bottom: 20px;
+        max-width: 330px;
+        margin: 15px;
+    }
+    .inputBox{
+        max-width: 330px;
+    }
+    .inputBox input[type="text"],
+    .inputBox input[type="email"],
+    .inputBox textarea {
+        width: 330px;  
+    }
+    .inputBox label {
+        margin-left: 10px;
+        max-width: 330px;
+    }
+    .imgBox {
+        display: none;
+    }
+    .rrss{
+        margin-left: -70px;
+        margin-top: 10px;
+    }
+    .form input[type="submit"]{
+        margin: 0 43px;
+    }
+    
+}

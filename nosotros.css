@@ -1,0 +1,420 @@
+.set1{
+    display: flex;
+    align-items: center;
+    padding-left: 300px;
+    padding-bottom: 160px;
+    background-color: #4479a6;
+    height: 800px;
+}
+
+.txt-1 {
+    width: 700px;
+    color: #ffffff;
+}
+
+.title1 {
+    font-size: 45px;
+}
+
+.parrafo1{
+    font-size: 18px;
+}
+
+.imagen1 {
+    width: 500px;
+    margin-top: -660px;
+    margin-left: 1100px;
+    box-shadow: 0px 0px 10px 2px #4479a6;
+    transition: 0.5s;
+    position: absolute;
+}
+
+.imagen1:hover {
+    transform: scale(1.1);
+}
+
+.imagen2{
+    width: 750px;
+    margin-left: 300px;
+    margin-top: -300px;
+    box-shadow: 0px 0px 10px 2px #4479a6;
+    transition: 0.5s;
+}
+
+.imagen2:hover {
+    transform: scale(1.1);
+}
+
+/* valores */
+
+.valores {
+    max-width: 760px;
+    margin: 50px 290px;
+}
+
+.valo{
+    color: #4479a6;
+    font-size: 45px;
+    font-weight: 700;
+    text-align: center;
+}
+.valor{
+    display: flex;
+    align-items: center;
+    gap: 15px;    
+}
+
+.numero {
+    font-size: 70px;
+    font-weight: 700;
+    color: #b0b5bb;
+    width: 80px;
+    flex-shrink: 0;
+}
+
+.icono{
+    background-color: #4479a6;
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-left: 10px;
+}
+
+.icono img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+.txt-2 h3 {
+    margin: 0;
+    color: #4479a6;
+    font-weight: 700;
+}
+
+.val {
+    font-size: 15px;
+    color: #4479a6;
+}
+
+.imagen3{
+    width: 500px;
+    margin-top: -700px;
+    margin-left: 810px;
+    box-shadow: 0px 0px 10px 2px #4479a6;
+    transition: 0.5s;
+    position: absolute;
+}
+
+.imagen3:hover {
+    transform: scale(1.1);
+}
+
+/*Mision&vision*/
+
+.block {
+    display: flex;
+    max-width: 1600px;
+    margin: 0 auto;
+    gap: 30px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    align-items: center;
+}
+
+.subblock {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.title3 {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    align-items: end;
+}
+
+.icons {
+    background-color: #4479a6;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    padding: 8px;
+}
+
+.txt-3 h1 {
+    color: #4479a6;
+    font-size: 40px;
+    margin-bottom: -10px;
+}
+
+.txt-3 p {
+    color: #4479a6;
+    font-size: 15px;
+    text-align: justify;
+}
+.imgmod4 {
+    display: flex;
+    box-shadow: 0px 0px 10px 2px #4479a6;
+}
+
+.imgmod4 img{
+    width: 100%;
+}
+
+ /* Compromiso*/
+
+.comp {
+    max-width: 1700px;
+    margin: 0 auto;
+    position: relative; 
+}
+
+.comp1 {
+    width: 100%;
+    height: auto;
+    box-shadow: 0px 0px 10px 2px #4479a6;
+}
+
+.comp2{
+    display: none;
+}
+
+.info-comp {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #4479a6;
+}
+
+.info-comp h1 {
+    font-size: 45px;
+    padding-bottom: 20px;
+}
+
+.info-comp p {
+    font-size: 18px;
+}
+
+@media (max-width:1366px) {
+    .set1 {
+        padding: 0px 100px;
+        text-align: justify;
+        height: 600px;   
+    }
+    .txt-1 {
+        width: 670px;
+    }
+    .txt-1 h1 {
+        font-size: 30px;
+    }
+    .txt-1 p {
+        font-size: 18px;
+    }
+    .imagen1 {
+        width: 30%;
+        margin: -450px 850px;
+    }
+    .imagen2 {
+        width: 50%;
+        margin: -200px 100px;
+    }
+    .imagen3 {
+        width: 30%;
+        margin: -550px 750px
+    }
+    .imagen3:hover {
+        transform: none;
+    }
+
+    /*Valores*/
+
+    .valores {
+        width: 50%;
+        margin-top: 210px;
+        margin-left: 100px;
+    }
+    .valor {
+        margin: 10px 0;
+    }
+    .numero {
+        font-size: 50px;
+    }
+    .icono {
+        width: 50px;
+        height: 50px;
+        margin-left: -20px;
+    }
+    .icono img {
+        width: 30px;
+        height: 30px; 
+    }
+
+    .txt-2 h3 {
+        font-weight: 700;
+    }
+    .val {
+        font-size: 14px;
+        color: #4479a6;
+    }
+
+    /*Mision Vsion*/
+
+    .block {
+        max-width: 1200px;
+        margin: 0 auto;
+        gap: 30px;
+        margin-top: 50px;
+        margin-bottom: 50px;
+    }
+    .subblock {
+        gap: 30px;
+    }
+    .icons {
+        width: 40px;
+        height: 40px;
+    }
+
+    .txt-3 h1 {
+        font-size: 35px;
+    }
+    .txt-3 p {
+        font-size: 13px;
+        text-align: justify;
+    }
+
+
+    
+    /*Compromiso*/
+
+    .comp {
+        max-width: 1200px;
+    }
+    .comp h1 {
+        font-size: 19px;
+        text-align: center;
+        margin-top: 50px;
+    }
+    .comp p {
+        font-size: 15px;
+    }
+}
+
+@media(max-width:768px) {
+    .set1 {
+        padding: 0px 15px 100px;
+        text-align: justify;
+        height: 700px;
+        
+    }
+    .txt-1 h1 {
+        font-size: 25px;
+        text-align: center;
+    }
+    .txt-1 p {
+        font-size: 15px;
+    }
+    .imagen1 {
+        width: 90%;
+        margin: -200px 18px;
+        position: relative;
+    }
+    .imagen1:hover{
+        transform: none;
+    }
+    .imagen2 {
+        display: none;
+    }
+    .imagen3 {
+        width: 90%;
+        margin: 20px 18px;
+        position: relative;
+    }
+    .imagen3:hover {
+        transform: none;
+    }
+
+    /*Valores*/
+
+    .valores {
+        margin: 230px 20px -50px;
+        display: block;
+        width: 90%;
+    }
+    .valo {
+        font-size: 30px;
+    }
+    .valor{
+        display: block;
+    }
+    .val{
+        text-align: justify;
+    }
+    .numero , .icono {
+        display: inline-flex;
+        vertical-align: middle;
+    }
+    .numero {
+        font-size: 50px;
+        width: auto;
+    }
+    .icono {
+        width: 50px;
+        height: 50px;
+        margin-left: 10px;
+    }
+    .icono img {
+        width: 24px;
+        height: 24px;
+    }
+
+    /*Mision Vsion*/
+
+    .block {
+        display: block;
+        margin: 50px 15px;
+    }
+    .subblock {
+        display: block;
+    }
+    .txt-3 {
+        margin-top: 25px;
+        margin-bottom: 25px;
+    }
+    .title3 {
+        justify-content: center;
+    }
+    
+    /*Compromiso*/
+    .comp1 {
+        display: none;
+    }
+    .comp2 {
+        display: flex;
+        width: 100%;
+        
+        box-shadow: 0px 0px 10px 2px #4479a6;
+    }
+    .info-comp {
+        position: absolute;
+        text-align: justify;
+        padding: 20px;
+        width: 375px;
+
+    }
+    .comp h1 {
+        font-size: 19px;
+        text-align: center;
+    }
+    .comp p {
+        font-size: 15px;
+    }
+}
